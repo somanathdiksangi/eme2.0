@@ -1,0 +1,143 @@
+{
+  "project_id": "63055d9a-cb78-4452-9d2b-4b1e6906fc51",
+  "files": [
+    {
+      "path": "package.json",
+      "size": 661,
+      "type": "config"
+    },
+    {
+      "path": "vite.config.js",
+      "size": 417,
+      "type": "config"
+    },
+    {
+      "path": "tailwind.config.js",
+      "size": 661,
+      "type": "config"
+    },
+    {
+      "path": "postcss.config.js",
+      "size": 77,
+      "type": "config"
+    },
+    {
+      "path": "index.html",
+      "size": 397,
+      "type": "config"
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 349,
+      "type": "entry"
+    },
+    {
+      "path": "src/index.css",
+      "size": 1759,
+      "type": "style"
+    },
+    {
+      "path": "src/data/mock.js",
+      "size": 3546,
+      "type": "data"
+    },
+    {
+      "path": "src/components/Layout.jsx",
+      "size": 1837,
+      "type": "component"
+    },
+    {
+      "path": "src/components/EquipmentCatalog.jsx",
+      "size": 2005,
+      "type": "component"
+    },
+    {
+      "path": "src/components/EquipmentDetail.jsx",
+      "size": 1998,
+      "type": "component"
+    },
+    {
+      "path": "src/components/ExerciseList.jsx",
+      "size": 1586,
+      "type": "component"
+    },
+    {
+      "path": "src/components/ExerciseDetail.jsx",
+      "size": 2549,
+      "type": "component"
+    },
+    {
+      "path": "src/components/BookingForm.jsx",
+      "size": 3388,
+      "type": "component"
+    },
+    {
+      "path": "src/components/SessionCalendar.jsx",
+      "size": 2636,
+      "type": "component"
+    },
+    {
+      "path": "src/components/MembershipDetails.jsx",
+      "size": 1734,
+      "type": "component"
+    },
+    {
+      "path": "src/components/UpgradeOptions.jsx",
+      "size": 2813,
+      "type": "component"
+    },
+    {
+      "path": "src/components/GymMap.jsx",
+      "size": 1595,
+      "type": "component"
+    },
+    {
+      "path": "src/components/EquipmentLocator.jsx",
+      "size": 1889,
+      "type": "component"
+    },
+    {
+      "path": "src/pages/Home.jsx",
+      "size": 968,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Equipment.jsx",
+      "size": 407,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Exercises.jsx",
+      "size": 1118,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Bookings.jsx",
+      "size": 2632,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Membership.jsx",
+      "size": 973,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Map.jsx",
+      "size": 718,
+      "type": "page"
+    },
+    {
+      "path": "src/App.jsx",
+      "size": 776,
+      "type": "component"
+    },
+    {
+      "path": "README.md",
+      "size": 4607,
+      "type": "file"
+    }
+  ],
+  "built_at": "2026-03-24T19:25:41.974022",
+  "model": "openai/gpt-4o",
+  "tasks_completed": 6
+}

@@ -1,0 +1,98 @@
+{
+  "project_id": "1cfaaeff-4761-4584-a2a3-4ca5347d4174",
+  "files": [
+    {
+      "path": "package.json",
+      "size": 600,
+      "type": "config"
+    },
+    {
+      "path": "vite.config.js",
+      "size": 134,
+      "type": "config"
+    },
+    {
+      "path": "tailwind.config.js",
+      "size": 521,
+      "type": "config"
+    },
+    {
+      "path": "postcss.config.js",
+      "size": 77,
+      "type": "config"
+    },
+    {
+      "path": "index.html",
+      "size": 358,
+      "type": "config"
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 347,
+      "type": "entry"
+    },
+    {
+      "path": "src/index.css",
+      "size": 968,
+      "type": "style"
+    },
+    {
+      "path": "src/components/Layout.jsx",
+      "size": 1685,
+      "type": "component"
+    },
+    {
+      "path": "src/components/CropList.jsx",
+      "size": 1462,
+      "type": "component"
+    },
+    {
+      "path": "src/components/WeatherAlert.jsx",
+      "size": 1499,
+      "type": "component"
+    },
+    {
+      "path": "src/pages/Home.jsx",
+      "size": 3625,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Dashboard.jsx",
+      "size": 3101,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/CropDetail.jsx",
+      "size": 4043,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Reports.jsx",
+      "size": 2367,
+      "type": "page"
+    },
+    {
+      "path": "src/App.jsx",
+      "size": 683,
+      "type": "component"
+    },
+    {
+      "path": "backend/server.py",
+      "size": 2046,
+      "type": "api"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "size": 136,
+      "type": "config"
+    },
+    {
+      "path": "README.md",
+      "size": 3346,
+      "type": "docs"
+    }
+  ],
+  "built_at": "2026-03-21T19:45:41.992035",
+  "model": "openai/gpt-4o",
+  "tasks_completed": 7
+}

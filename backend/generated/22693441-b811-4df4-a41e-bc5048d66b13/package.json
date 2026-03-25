@@ -1,0 +1,33 @@
+{
+  "name": "cropcare",
+  "version": "1.0.0",
+  "description": "CropCare is a web application designed to help farmers monitor the health of their crops and provide real-time market price updates.",
+  "main": "src/main.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "chart.js": "^4.5.1",
+    "lucide-react": "^0.507.0",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^18.3.1",
+    "react-is": "^19.2.4",
+    "react-router-dom": "^7.5.1",
+    "recharts": "^3.8.0",
+    "swr": "^2.4.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.4.1"
+  },
+  "type": "module",
+  "author": "",
+  "license": "ISC"
+}

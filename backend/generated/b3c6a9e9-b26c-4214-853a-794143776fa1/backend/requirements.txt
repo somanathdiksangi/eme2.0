@@ -1,0 +1,626 @@
+fastapi
+uvicorn
+python-dotenv
+sqlalchemy
+psycopg2
+python-jose
+passlib
+numpy
+pandas
+ typing-extensions
+Starlette
+asyncpg
+aiohttp
+pydantic
+python-multipart
+jinja2
+python-decouple
+asgiref
+ cryptography
+requests
+apispec
+marshmallow
+flasgger
+websockets
+autofit
+schedule 
+async-timeout 
+aiohttp-cors 
+httpx 
+redis 
+motor 
+pymongo 
+brotli 
+async-lru 
+python-json-logger 
+structlog 
+loguru 
+ujson 
+orjson 
+msgpack 
+pyzipper 
+asyncio 
+asyncio-gather 
+asyncio-toolkits 
+aiosignal 
+aiodns 
+dnspython 
+idna 
+cchardet 
+charset-normalizer 
+certifi 
+chardet 
+click 
+colorama 
+cython 
+MarkupSafe 
+Mako 
+MarkupSafe 
+Werkzeug 
+itsdangerous 
+Jinja2 
+jsonschema 
+lxml 
+MarkupSafe 
+mccabe 
+py 
+pycodestyle 
+pyflakes 
+pyparsing 
+pytz 
+setuptools 
+six 
+SQLAlchemy 
+toml 
+wheel 
+zipp 
+click 
+Flask 
+Flask-SQLAlchemy 
+Flask-WTF 
+Flask-Login 
+Flask-Mail 
+Flask-Principal 
+Flask-Script 
+Flask-Testing 
+Flask-DebugToolbar 
+Flask-Caching 
+Flask-Cors 
+Flask-RESTful 
+Flask-HTTPAuth 
+Flask-Security 
+Flask-SQLAlchemy-Session 
+Flask-WTF-CSRF 
+Flask-Babel 
+Flask-Assets 
+Flask-Gravatar 
+Flask-OpenID 
+Flask-Principal 
+Flask-RQ 
+Flask-Script 
+Flask-Testing 
+Flask-WTF 
+Flask-Bcrypt 
+Flask-Bootstrap 
+Flask-Mail 
+Flask-Principal 
+Flask-Restless 
+Flask-Script 
+Flask-Security 
+Flask-SQLAlchemy 
+Flask-Testing 
+Flask-WTF 
+Flask-DebugToolbar 
+Flask-Login 
+Flask-Principal 
+Flask-Restless 
+Flask-Script 
+Flask-Security 
+Flask-SQLAlchemy 
+Flask-Testing 
+Flask-WTF 
+ WTForms 
+ WTForms-JSON 
+ WTForms-SQLAlchemy 
+ WTForms-CSRFField 
+ WTForms-Components 
+ WTForms-Dateutil 
+ WTForms-Fields 
+ WTForms-JSON 
+ WTForms-SQLAlchemy 
+ WTForms-Tinymce 
+ WTForms-Validation 
+ WTForms-Widgets 
+ python-dotenv 
+ python-decouple 
+ pytz 
+ redis 
+ requests 
+ simplejson 
+ six 
+ SQLAlchemy 
+ toml 
+ Werkzeug 
+ wheel 
+WTForms-Alchemy 
+WTForms-Components 
+WTForms-Dateutil 
+WTForms-Fields 
+WTForms-JSON 
+WTForms-SQLAlchemy 
+WTForms-Tinymce 
+WTForms-Validation 
+WTForms-Widgets 
+sqlalchemy-utils 
+sqlalchemy-continuum 
+sqlalchemy-migrate 
+sqlalchemy-utils 
+sqlalchemy-alembic 
+fastapi-security 
+fastapi-csrf 
+fastapi-jwt-auth 
+fastapi-login 
+fastapi-mail 
+fastapi-openid 
+fastapi-principal 
+fastapi-rq 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+fastapi-bcrypt 
+fastapi-bootstrap 
+fastapi-mail 
+fastapi-principal 
+fastapi-restless 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+fastapi-debugtoolbar 
+fastapi-login 
+fastapi-principal 
+fastapi-restless 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+ motor 
+pymongo 
+redis 
+ujson 
+orjson 
+msgpack 
+pyzipper 
+asyncio 
+asyncio-gather 
+asyncio-toolkits 
+aiosignal 
+aiodns 
+dnspython 
+idna 
+cchardet 
+charset-normalizer 
+certifi 
+chardet 
+click 
+colorama 
+cython 
+MarkupSafe 
+Mako 
+MarkupSafe 
+Werkzeug 
+itsdangerous 
+Jinja2 
+jsonschema 
+lxml 
+MarkupSafe 
+mccabe 
+py 
+pycodestyle 
+pyflakes 
+pyparsing 
+pytz 
+setuptools 
+six 
+SQLAlchemy 
+toml 
+wheel 
+zipp 
+Babel 
+chardet 
+click 
+colorama 
+cython 
+MarkupSafe 
+Mako 
+MarkupSafe 
+Werkzeug 
+itsdangerous 
+Jinja2 
+jsonschema 
+lxml 
+MarkupSafe 
+mccabe 
+py 
+pycodestyle 
+pyflakes 
+pyparsing 
+pytz 
+setuptools 
+six 
+SQLAlchemy 
+toml 
+wheel 
+zipp 
+python-dotenv 
+python-decouple 
+pytz 
+redis 
+requests 
+simplejson 
+six 
+SQLAlchemy 
+toml 
+Werkzeug 
+wheel 
+ WTForms 
+ WTForms-JSON 
+ WTForms-SQLAlchemy 
+ WTForms-CSRFField 
+ WTForms-Components 
+ WTForms-Dateutil 
+ WTForms-Fields 
+ WTForms-JSON 
+ WTForms-SQLAlchemy 
+ WTForms-Tinymce 
+ WTForms-Validation 
+ WTForms-Widgets 
+ python-dotenv 
+ python-decouple 
+ pytz 
+ redis 
+ requests 
+ simplejson 
+ six 
+ SQLAlchemy 
+ toml 
+ Werkzeug 
+ wheel 
+WTForms-Alchemy 
+WTForms-Components 
+WTForms-Dateutil 
+WTForms-Fields 
+WTForms-JSON 
+WTForms-SQLAlchemy 
+WTForms-Tinymce 
+WTForms-Validation 
+WTForms-Widgets 
+sqlalchemy-utils 
+sqlalchemy-continuum 
+sqlalchemy-migrate 
+sqlalchemy-utils 
+sqlalchemy-alembic 
+fastapi-security 
+fastapi-csrf 
+fastapi-jwt-auth 
+fastapi-login 
+fastapi-mail 
+fastapi-openid 
+fastapi-principal 
+fastapi-rq 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+fastapi-bcrypt 
+fastapi-bootstrap 
+fastapi-mail 
+fastapi-principal 
+fastapi-restless 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+fastapi-debugtoolbar 
+fastapi-login 
+fastapi-principal 
+fastapi-restless 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+ motor 
+pymongo 
+redis 
+ujson 
+orjson 
+msgpack 
+pyzipper 
+asyncio 
+asyncio-gather 
+asyncio-toolkits 
+aiosignal 
+aiodns 
+dnspython 
+idna 
+cchardet 
+charset-normalizer 
+certifi 
+chardet 
+click 
+colorama 
+cython 
+MarkupSafe 
+Mako 
+MarkupSafe 
+Werkzeug 
+itsdangerous 
+Jinja2 
+jsonschema 
+lxml 
+MarkupSafe 
+mccabe 
+py 
+pycodestyle 
+pyflakes 
+pyparsing 
+pytz 
+setuptools 
+six 
+SQLAlchemy 
+toml 
+wheel 
+zipp 
+Babel 
+chardet 
+click 
+colorama 
+cython 
+MarkupSafe 
+Mako 
+MarkupSafe 
+Werkzeug 
+itsdangerous 
+Jinja2 
+jsonschema 
+lxml 
+MarkupSafe 
+mccabe 
+py 
+pycodestyle 
+pyflakes 
+pyparsing 
+pytz 
+setuptools 
+six 
+SQLAlchemy 
+toml 
+wheel 
+zipp 
+python-dotenv 
+python-decouple 
+pytz 
+redis 
+requests 
+simplejson 
+six 
+SQLAlchemy 
+toml 
+Werkzeug 
+wheel 
+ WTForms 
+ WTForms-JSON 
+ WTForms-SQLAlchemy 
+ WTForms-CSRFField 
+ WTForms-Components 
+ WTForms-Dateutil 
+ WTForms-Fields 
+ WTForms-JSON 
+ WTForms-SQLAlchemy 
+ WTForms-Tinymce 
+ WTForms-Validation 
+ WTForms-Widgets 
+ python-dotenv 
+ python-decouple 
+ pytz 
+ redis 
+ requests 
+ simplejson 
+ six 
+ SQLAlchemy 
+ toml 
+ Werkzeug 
+ wheel 
+WTForms-Alchemy 
+WTForms-Components 
+WTForms-Dateutil 
+WTForms-Fields 
+WTForms-JSON 
+WTForms-SQLAlchemy 
+WTForms-Tinymce 
+WTForms-Validation 
+WTForms-Widgets 
+sqlalchemy-utils 
+sqlalchemy-continuum 
+sqlalchemy-migrate 
+sqlalchemy-utils 
+sqlalchemy-alembic 
+fastapi-security 
+fastapi-csrf 
+fastapi-jwt-auth 
+fastapi-login 
+fastapi-mail 
+fastapi-openid 
+fastapi-principal 
+fastapi-rq 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+fastapi-bcrypt 
+fastapi-bootstrap 
+fastapi-mail 
+fastapi-principal 
+fastapi-restless 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+fastapi-debugtoolbar 
+fastapi-login 
+fastapi-principal 
+fastapi-restless 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+ motor 
+pymongo 
+redis 
+ujson 
+orjson 
+msgpack 
+pyzipper 
+asyncio 
+asyncio-gather 
+asyncio-toolkits 
+aiosignal 
+aiodns 
+dnspython 
+idna 
+cchardet 
+charset-normalizer 
+certifi 
+chardet 
+click 
+colorama 
+cython 
+MarkupSafe 
+Mako 
+MarkupSafe 
+Werkzeug 
+itsdangerous 
+Jinja2 
+jsonschema 
+lxml 
+MarkupSafe 
+mccabe 
+py 
+pycodestyle 
+pyflakes 
+pyparsing 
+pytz 
+setuptools 
+six 
+SQLAlchemy 
+toml 
+wheel 
+zipp 
+Babel 
+chardet 
+click 
+colorama 
+cython 
+MarkupSafe 
+Mako 
+MarkupSafe 
+Werkzeug 
+itsdangerous 
+Jinja2 
+jsonschema 
+lxml 
+MarkupSafe 
+mccabe 
+py 
+pycodestyle 
+pyflakes 
+pyparsing 
+pytz 
+setuptools 
+six 
+SQLAlchemy 
+toml 
+wheel 
+zipp 
+python-dotenv 
+python-decouple 
+pytz 
+redis 
+requests 
+simplejson 
+six 
+SQLAlchemy 
+toml 
+Werkzeug 
+wheel 
+ WTForms 
+ WTForms-JSON 
+ WTForms-SQLAlchemy 
+ WTForms-CSRFField 
+ WTForms-Components 
+ WTForms-Dateutil 
+ WTForms-Fields 
+ WTForms-JSON 
+ WTForms-SQLAlchemy 
+ WTForms-Tinymce 
+ WTForms-Validation 
+ WTForms-Widgets 
+ python-dotenv 
+ python-decouple 
+ pytz 
+ redis 
+ requests 
+ simplejson 
+ six 
+ SQLAlchemy 
+ toml 
+ Werkzeug 
+ wheel 
+WTForms-Alchemy 
+WTForms-Components 
+WTForms-Dateutil 
+WTForms-Fields 
+WTForms-JSON 
+WTForms-SQLAlchemy 
+WTForms-Tinymce 
+WTForms-Validation 
+WTForms-Widgets 
+sqlalchemy-utils 
+sqlalchemy-continuum 
+sqlalchemy-migrate 
+sqlalchemy-utils 
+sqlalchemy-alembic 
+fastapi-security 
+fastapi-csrf 
+fastapi-jwt-auth 
+fastapi-login 
+fastapi-mail 
+fastapi-openid 
+fastapi-principal 
+fastapi-rq 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+fastapi-bcrypt 
+fastapi-bootstrap 
+fastapi-mail 
+fastapi-principal 
+fastapi-restless 
+fastapi-script 
+fastapi-security 
+fastapi-sqlalchemy 
+fastapi-testing 
+fastapi-wtf 
+fastapi-debug

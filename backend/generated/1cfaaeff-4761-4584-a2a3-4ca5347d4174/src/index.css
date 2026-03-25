@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Global Styles */
+body {
+  @apply bg-gray-900 text-white antialiased;
+  font-family: 'Inter', sans-serif;
+}
+
+a {
+  @apply text-blue-400 hover:text-blue-500;
+  transition: color 0.3s ease;
+}
+
+button {
+  @apply bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  @apply bg-blue-700;
+}
+
+input {
+  @apply bg-gray-800 border border-gray-700 text-white rounded-lg py-2 px-4;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  @apply border-blue-500 outline-none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold;
+}
+
+h1 {
+  @apply text-4xl;
+}
+
+h2 {
+  @apply text-3xl;
+}
+
+h3 {
+  @apply text-2xl;
+}
+
+/* Utility Classes */
+.bg-dark {
+  @apply bg-gray-800;
+}
+
+.text-accent {
+  @apply text-green-400;
+}
+
+.border-accent {
+  @apply border-green-400;
+}
+
+.transition-base {
+  transition: all 0.3s ease;
+}
+
+.shadow-base {
+  @apply shadow-lg;
+}

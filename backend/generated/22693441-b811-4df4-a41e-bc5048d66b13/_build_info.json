@@ -1,0 +1,108 @@
+{
+  "project_id": "22693441-b811-4df4-a41e-bc5048d66b13",
+  "files": [
+    {
+      "path": "package.json",
+      "size": 692,
+      "type": "config"
+    },
+    {
+      "path": "vite.config.js",
+      "size": 135,
+      "type": "config"
+    },
+    {
+      "path": "tailwind.config.js",
+      "size": 669,
+      "type": "config"
+    },
+    {
+      "path": "postcss.config.js",
+      "size": 77,
+      "type": "config"
+    },
+    {
+      "path": "index.html",
+      "size": 498,
+      "type": "config"
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 376,
+      "type": "entry"
+    },
+    {
+      "path": "src/index.css",
+      "size": 813,
+      "type": "style"
+    },
+    {
+      "path": "src/components/Layout.jsx",
+      "size": 510,
+      "type": "component"
+    },
+    {
+      "path": "src/components/Header.jsx",
+      "size": 1737,
+      "type": "component"
+    },
+    {
+      "path": "src/components/CropHealthSummary.jsx",
+      "size": 1416,
+      "type": "component"
+    },
+    {
+      "path": "src/components/MarketPrices.jsx",
+      "size": 2539,
+      "type": "component"
+    },
+    {
+      "path": "src/components/Alerts.jsx",
+      "size": 1386,
+      "type": "component"
+    },
+    {
+      "path": "src/pages/Home.jsx",
+      "size": 2791,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Dashboard.jsx",
+      "size": 2450,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/CropDetails.jsx",
+      "size": 2623,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/MarketPrices.jsx",
+      "size": 2337,
+      "type": "page"
+    },
+    {
+      "path": "src/App.jsx",
+      "size": 861,
+      "type": "component"
+    },
+    {
+      "path": "backend/server.py",
+      "size": 2375,
+      "type": "api"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "size": 154,
+      "type": "config"
+    },
+    {
+      "path": "README.md",
+      "size": 4040,
+      "type": "docs"
+    }
+  ],
+  "built_at": "2026-03-21T19:01:27.164099",
+  "model": "openai/gpt-4o",
+  "tasks_completed": 7
+}

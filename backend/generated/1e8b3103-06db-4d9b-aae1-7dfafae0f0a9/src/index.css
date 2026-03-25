@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+  body {
+    @apply bg-gray-900 text-gray-200;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply py-2 px-4 rounded-md;
+    @apply text-white bg-blue-500 hover:bg-blue-700;
+    @apply transition duration-200 ease-in-out;
+  }
+
+  .btn-primary {
+    @apply bg-orange-500 hover:bg-orange-700;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-500 hover:bg-gray-700;
+  }
+
+  .card {
+    @apply bg-gray-800 rounded-md shadow-md;
+    @apply p-4;
+  }
+
+  .card-header {
+    @apply bg-gray-700;
+    @apply p-2;
+    @apply rounded-t-md;
+  }
+
+  .card-body {
+    @apply p-4;
+  }
+
+  .loader {
+    @apply border-4 border-gray-200 border-t-gray-500;
+    @apply rounded-full;
+    @apply h-12 w-12;
+    @apply animate-spin;
+  }
+}
+
+@layer utilities {
+  .text-lg {
+    font-size: 1.125rem;
+  }
+
+  .text-xl {
+    font-size: 1.25rem;
+  }
+
+  .text-2xl {
+    font-size: 1.5rem;
+  }
+
+  .text-3xl {
+    font-size: 1.875rem;
+  }
+
+  .text-4xl {
+    font-size: 2.25rem;
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "project_id": "441bd2d7-13b6-4432-88b3-f79f8e369677",
+  "files": [
+    {
+      "path": "package.json",
+      "size": 572,
+      "type": "config"
+    },
+    {
+      "path": "vite.config.js",
+      "size": 532,
+      "type": "config"
+    },
+    {
+      "path": "tailwind.config.js",
+      "size": 613,
+      "type": "config"
+    },
+    {
+      "path": "postcss.config.js",
+      "size": 80,
+      "type": "config"
+    },
+    {
+      "path": "index.html",
+      "size": 404,
+      "type": "config"
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 222,
+      "type": "entry"
+    },
+    {
+      "path": "src/index.css",
+      "size": 1858,
+      "type": "style"
+    },
+    {
+      "path": "src/components/Layout.jsx",
+      "size": 439,
+      "type": "component"
+    },
+    {
+      "path": "src/pages/Home.jsx",
+      "size": 1054,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Classes.jsx",
+      "size": 2541,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Equipment.jsx",
+      "size": 3136,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Workouts.jsx",
+      "size": 3199,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Trainers.jsx",
+      "size": 2143,
+      "type": "page"
+    },
+    {
+      "path": "src/App.jsx",
+      "size": 853,
+      "type": "component"
+    },
+    {
+      "path": "backend/server.py",
+      "size": 7775,
+      "type": "api"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "size": 1873,
+      "type": "config"
+    },
+    {
+      "path": "README.md",
+      "size": 4291,
+      "type": "docs"
+    }
+  ],
+  "built_at": "2026-03-20T21:20:10.072942",
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "tasks_completed": 7
+}

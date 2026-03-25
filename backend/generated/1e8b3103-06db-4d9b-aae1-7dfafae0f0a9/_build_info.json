@@ -1,0 +1,123 @@
+{
+  "project_id": "1e8b3103-06db-4d9b-aae1-7dfafae0f0a9",
+  "files": [
+    {
+      "path": "package.json",
+      "size": 475,
+      "type": "config"
+    },
+    {
+      "path": "vite.config.js",
+      "size": 499,
+      "type": "config"
+    },
+    {
+      "path": "tailwind.config.js",
+      "size": 885,
+      "type": "config"
+    },
+    {
+      "path": "postcss.config.js",
+      "size": 80,
+      "type": "config"
+    },
+    {
+      "path": "index.html",
+      "size": 393,
+      "type": "config"
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 331,
+      "type": "entry"
+    },
+    {
+      "path": "src/index.css",
+      "size": 1165,
+      "type": "style"
+    },
+    {
+      "path": "src/components/Layout.jsx",
+      "size": 733,
+      "type": "component"
+    },
+    {
+      "path": "src/components/TrainerCard.jsx",
+      "size": 1350,
+      "type": "component"
+    },
+    {
+      "path": "src/components/WorkoutPlanCard.jsx",
+      "size": 190,
+      "type": "component"
+    },
+    {
+      "path": "src/pages/Home.jsx",
+      "size": 2572,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Dashboard.jsx",
+      "size": 3685,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Trainers.jsx",
+      "size": 2006,
+      "type": "page"
+    },
+    {
+      "path": "src/App.jsx",
+      "size": 697,
+      "type": "component"
+    },
+    {
+      "path": "backend/server.py",
+      "size": 5322,
+      "type": "api"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "size": 9418,
+      "type": "config"
+    },
+    {
+      "path": "src/pages/Dashboard.jsx",
+      "size": 2889,
+      "type": "page"
+    },
+    {
+      "path": "backend/server.py",
+      "size": 6025,
+      "type": "api"
+    },
+    {
+      "path": "src/components/TrainerCard.jsx",
+      "size": 1248,
+      "type": "component"
+    },
+    {
+      "path": "src/pages/Trainers.jsx",
+      "size": 2058,
+      "type": "page"
+    },
+    {
+      "path": "src/components/WorkoutPlanCard.jsx",
+      "size": 1670,
+      "type": "component"
+    },
+    {
+      "path": "src/pages/Dashboard.jsx",
+      "size": 3997,
+      "type": "page"
+    },
+    {
+      "path": "README.md",
+      "size": 3546,
+      "type": "docs"
+    }
+  ],
+  "built_at": "2026-03-20T22:26:45.759402",
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "tasks_completed": 10
+}

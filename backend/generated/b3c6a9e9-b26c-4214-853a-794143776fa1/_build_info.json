@@ -1,0 +1,93 @@
+{
+  "project_id": "b3c6a9e9-b26c-4214-853a-794143776fa1",
+  "files": [
+    {
+      "path": "package.json",
+      "size": 36,
+      "type": "config"
+    },
+    {
+      "path": "vite.config.js",
+      "size": 637,
+      "type": "config"
+    },
+    {
+      "path": "tailwind.config.js",
+      "size": 453,
+      "type": "config"
+    },
+    {
+      "path": "postcss.config.js",
+      "size": 141,
+      "type": "config"
+    },
+    {
+      "path": "index.html",
+      "size": 387,
+      "type": "config"
+    },
+    {
+      "path": "src/main.jsx",
+      "size": 315,
+      "type": "entry"
+    },
+    {
+      "path": "src/index.css",
+      "size": 1668,
+      "type": "style"
+    },
+    {
+      "path": "src/components/Layout.jsx",
+      "size": 419,
+      "type": "component"
+    },
+    {
+      "path": "src/pages/Home.jsx",
+      "size": 1121,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/PremiumMembership.jsx",
+      "size": 2704,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/WorkoutPlans.jsx",
+      "size": 1917,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/TrainingSessions.jsx",
+      "size": 2842,
+      "type": "page"
+    },
+    {
+      "path": "src/pages/Progress.jsx",
+      "size": 4259,
+      "type": "page"
+    },
+    {
+      "path": "src/App.jsx",
+      "size": 869,
+      "type": "component"
+    },
+    {
+      "path": "backend/server.py",
+      "size": 6144,
+      "type": "api"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "size": 8022,
+      "type": "config"
+    },
+    {
+      "path": "README.md",
+      "size": 4558,
+      "type": "docs"
+    }
+  ],
+  "built_at": "2026-03-20T21:57:06.235223",
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "tasks_completed": 7
+}
